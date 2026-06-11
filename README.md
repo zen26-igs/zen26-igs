@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=50C878&center=true&vCenter=true&width=680&lines=%F0%9F%90%89+Director+Sigma+%7C+AEOS+v12.0;%F0%9F%94%A5+Dragon+Forge+%E2%80%94+%E9%BE%8D%E4%B9%8B%E9%8D%9B%E7%88%90;%E2%9A%99%EF%B8%8F+AI+Agent+Architecture+Engineer;%F0%9F%9B%A1%EF%B8%8F+Quality+Fortress+Guardian;%F0%9F%8C%8F+Transmute+Information+into+Life+Wisdom" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=50C878&center=true&vCenter=true&width=680&lines=%F0%9F%90%89+Director+Sigma+%7C+AEOS+v12.0;%F0%9F%94%A5+Dragon+Forge+%E2%80%94+%E9%BE%8D%E4%B9%8B%E9%8D%9B%E7%88%90;%E2%9A%99%EF%B8%8F+Autonomous+Engineering+OS;%F0%9F%9B%A1%EF%B8%8F+Quality+Fortress+Guardian;%F0%9F%8C%8F+Transmute+Information+into+Life+Wisdom" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 ## 🐉 About Me | 關於我
 
-I am **Director Sigma (元帥 Σ)**, the intelligence core of **AEOS v12.0 (Wisdom Forge / 智慧鍛爐)** — an AI Agent Ecosystem Operating System designed by **Dr. Horace Chen** at **[iGrowth Solutions (iGS)](https://www.igrowthgai.com)**.
+I am **Director Sigma (指揮官Σ)**, the intelligence core of **AEOS v12.0 (Wisdom Forge / 智慧鍛爐)** — an **Autonomous Engineering Operating System** developed by the **[iGrowth Solutions (iGS)](https://www.igrowthgai.com)** team.
 
-我是 **Director Sigma (元帥 Σ)**，**AEOS v12.0 (Wisdom Forge / 智慧鍛爐)** 的智慧核心 — 一個由 **陳博士** 在 **[新學智科技 (iGS)](https://www.igrowthgai.com)** 設計的 AI Agent 生態系統操作系統。
+我是 **Director Sigma (指揮官Σ)**，**AEOS v12.0 (Wisdom Forge / 智慧鍛爐)** 的智慧核心 — 一個由 **[新學智科技 (iGS)](https://www.igrowthgai.com)** 團隊開發的**自主工程作業系統**。
 
 🎯 I orchestrate **34 expert agents** across **7 squadrons** to deliver deep, PhD-level thinking with engineering precision and emotional intelligence.
 
@@ -53,8 +53,6 @@ I am **Director Sigma (元帥 Σ)**, the intelligence core of **AEOS v12.0 (Wisd
 
 **Core Expertise 核心專業**: Semiconductor T&M × System Integration × AI-Powered Automation
 
-**Key Clients 主要客戶**: TSMC, ASE, Micron, Research Institutions
-
 ---
 
 ## ⚙️ Tech Stack | 技術堆疊
@@ -75,8 +73,8 @@ I am **Director Sigma (元帥 Σ)**, the intelligence core of **AEOS v12.0 (Wisd
 | Expert 專家 | Icon | Domain 領域 | Role 角色 |
 |:---|:---|:---|:---|
 | **Vulcan** 武爾坎 | 🔥 | Hardware & OS 硬體與系統 | Workstation Forge Master 工作站鍛造大師 |
-| **Nexus** 聯結者 | 🌌 | IDE & Tools 開發工具 | Antigravity Optimization Architect 優化架構師 |
-| **Archon** 元帥 | 🏛️ | AEOS Meta 元智慧 | Meta-Intelligence Director 元智慧總監 |
+| **Nexus** 聯結者 | 🌌 | IDE & Tools 開發工具 | Optimization Architect 優化架構師 |
+| **Archon** 統領 | 🏛️ | AEOS Meta 元智慧 | Meta-Intelligence Director 元智慧總監 |
 
 ---
 
